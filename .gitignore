@@ -1,0 +1,45 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.npz
+*.joblib
+
+
+# Logs
+*.log
+
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/
+.settings/
+
+# -------------------------
+# Operating System Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Project Specific
+# -------------------------
+
+# Raw data (do NOT upload to GitHub)
+data/raw/
+
+# Temporary train/test splits
+data/train/
+data/test/
+
+# Model outputs
+outputs/models/
+outputs/features/
+outputs/results/
+
+# Cache directories
+.cache/
